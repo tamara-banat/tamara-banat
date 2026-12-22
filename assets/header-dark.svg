@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Tamara Banat</title>
+  <desc id="desc">UI/UX designer working on AI models. Designing interfaces that feel inevitable, and the models that make them think.</desc>
+  <style>
+    @keyframes drift1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-60px, 40px) } }
+    @keyframes drift2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-90px,-30px) } }
+    @keyframes drift3 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(70px,-50px) } }
+    @keyframes drift4 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(40px, 30px) } }
+    @keyframes rise   { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    @keyframes pulse  { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+    .d1 { animation: drift1 18s ease-in-out infinite }
+    .d2 { animation: drift2 22s ease-in-out infinite }
+    .d3 { animation: drift3 20s ease-in-out infinite }
+    .d4 { animation: drift4 16s ease-in-out infinite }
+    .r1 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .05s }
+    .r2 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .18s }
+    .r3 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .31s }
+    .r4 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .44s }
+    .live { animation: pulse 2.4s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+  <clipPath id="card"><rect width="1200" height="520" rx="32"/></clipPath>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="520" fill="#0A0A0F"/>
+    
+  <defs>
+    <filter id="blurh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+    <radialGradient id="o1h"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2h"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#4F46E5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o3h"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o4h"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g filter="url(#blurh)" opacity="0.55">
+    <circle class="d1" cx="936" cy="114" r="230" fill="url(#o1h)"/>
+    <circle class="d2" cx="1116" cy="442" r="200" fill="url(#o2h)"/>
+    <circle class="d3" cx="660" cy="494" r="170" fill="url(#o3h)"/>
+    <circle class="d4" cx="792" cy="26" r="90" fill="url(#o4h)"/>
+  </g>
+    <!-- fine grid -->
+    <g stroke="rgba(255,255,255,0.08)" stroke-width="1">
+      <line x1="80" y1="0" x2="80" y2="520"/><line x1="160" y1="0" x2="160" y2="520"/><line x1="240" y1="0" x2="240" y2="520"/><line x1="320" y1="0" x2="320" y2="520"/><line x1="400" y1="0" x2="400" y2="520"/><line x1="480" y1="0" x2="480" y2="520"/><line x1="560" y1="0" x2="560" y2="520"/><line x1="640" y1="0" x2="640" y2="520"/><line x1="720" y1="0" x2="720" y2="520"/><line x1="800" y1="0" x2="800" y2="520"/><line x1="880" y1="0" x2="880" y2="520"/><line x1="960" y1="0" x2="960" y2="520"/><line x1="1040" y1="0" x2="1040" y2="520"/><line x1="1120" y1="0" x2="1120" y2="520"/>
+    </g>
+    <rect width="1200" height="520" fill="#0A0A0F" opacity=".35"/>
+    <!-- glass panel -->
+    <g class="r1">
+      <rect x="56" y="56" width="700" height="408" rx="26" fill="rgba(255,255,255,0.055)" stroke="rgba(255,255,255,0.12)"/>
+      <rect x="57" y="57" width="698" height="1.2" rx=".6" fill="#FFFFFF" opacity=".35"/>
+    </g>
+    <text class="r2" x="100" y="128" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="14" letter-spacing="3.2" fill="#6B6B76">UI/UX DESIGN  ·  AI MODELS  ·  PRODUCT</text>
+    <defs><linearGradient id="nameg" x1="0" x2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C9BFFF"/></linearGradient></defs>
+    <text class="r2" x="96" y="232" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="96" font-weight="650" letter-spacing="-3.6" fill="url(#nameg)">Tamara Banat</text>
+    <text class="r3" x="100" y="292" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="400" letter-spacing="-.3" fill="#A1A1AA">Designing interfaces that feel inevitable,</text>
+    <text class="r3" x="100" y="326" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="400" letter-spacing="-.3" fill="#A1A1AA">and the models that make them think.</text>
+    <g class="r4">
+      <text x="100" y="400" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1" fill="#6B6B76">design · build · intelligence_</text>
+    </g>
+    <!-- orbit mark -->
+    <g transform="translate(965,260)"><g class="r3" fill="none" stroke="#A78BFA">
+      <circle r="132" stroke-opacity=".22"/>
+      <circle r="92" stroke-opacity=".34"/>
+      <circle r="52" stroke-opacity=".5"/>
+      <g style="transform-origin:0 0; animation: spin 26s linear infinite">
+        <circle cx="132" cy="0" r="5" fill="#A78BFA" stroke="none"/>
+      </g>
+      <g style="transform-origin:0 0; animation: spin 14s linear infinite reverse">
+        <circle cx="0" cy="-92" r="4" fill="#F5F5F7" stroke="none" opacity=".8"/>
+      </g>
+      <circle r="9" fill="#A78BFA" stroke="none"/>
+    </g></g>
+    <style>@keyframes spin { to { transform: rotate(360deg) } }</style>
+  </g>
+</svg>

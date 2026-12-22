@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-label="geo-vision: Composable OpenStreetMap components for React &amp; Next.js, with live docs.">
+  <style>
+    @keyframes drift1 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-60px, 40px) } }
+    @keyframes drift2 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(-90px,-30px) } }
+    @keyframes drift3 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(70px,-50px) } }
+    @keyframes drift4 { 0%,100% { transform: translate(0,0) } 50% { transform: translate(40px, 30px) } }
+    @keyframes rise   { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+    @keyframes pulse  { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+    .d1 { animation: drift1 18s ease-in-out infinite }
+    .d2 { animation: drift2 22s ease-in-out infinite }
+    .d3 { animation: drift3 20s ease-in-out infinite }
+    .d4 { animation: drift4 16s ease-in-out infinite }
+    .r1 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .05s }
+    .r2 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .18s }
+    .r3 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .31s }
+    .r4 { animation: rise .9s cubic-bezier(.2,.7,.2,1) both .44s }
+    .live { animation: pulse 2.4s ease-in-out infinite }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important } }
+</style>
+  <clipPath id="cgeo1"><rect width="600" height="300" rx="26"/></clipPath>
+  <g clip-path="url(#cgeo1)">
+    <rect width="600" height="300" fill="#121219"/>
+    
+  <defs>
+    <filter id="blurgeo1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <radialGradient id="o1geo1"><stop offset="0" stop-color="#7C5CFF"/><stop offset="1" stop-color="#7C5CFF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o2geo1"><stop offset="0" stop-color="#4F46E5"/><stop offset="1" stop-color="#4F46E5" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o3geo1"><stop offset="0" stop-color="#C084FC"/><stop offset="1" stop-color="#C084FC" stop-opacity="0"/></radialGradient>
+    <radialGradient id="o4geo1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g filter="url(#blurgeo1)" opacity="0.55">
+    <circle class="d1" cx="468" cy="66" r="127" fill="url(#o1geo1)"/>
+    <circle class="d2" cx="558" cy="255" r="110" fill="url(#o2geo1)"/>
+    <circle class="d3" cx="330" cy="285" r="94" fill="url(#o3geo1)"/>
+    <circle class="d4" cx="396" cy="15" r="50" fill="url(#o4geo1)"/>
+  </g>
+    <rect width="600" height="300" fill="#121219" opacity=".55"/>
+    <rect x=".5" y=".5" width="599" height="299" rx="25.5" fill="none" stroke="rgba(255,255,255,0.12)"/>
+    <text x="40" y="56" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12" letter-spacing="2.4" fill="#A78BFA">OPEN-SOURCE MAPS</text>
+    <text x="38" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="650" letter-spacing="-1.6" fill="#F5F5F7">geo-vision</text>
+    <text x="40" y="160" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A1A1AA">Composable OpenStreetMap components for</text>
+    <text x="40" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="18" fill="#A1A1AA">React &amp; Next.js, with live docs.</text>
+    <g transform="translate(40.0,228)"><rect width="81.2" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="40.6" y="19.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#A1A1AA" letter-spacing=".2">Next.js</text></g>
+    <g transform="translate(129.2,228)"><rect width="111.6" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="55.8" y="19.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#A1A1AA" letter-spacing=".2">MapLibre GL</text></g>
+    <g transform="translate(248.8,228)"><rect width="88.8" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="44.4" y="19.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#A1A1AA" letter-spacing=".2">Tailwind</text></g>
+    <g transform="translate(345.6,228)"><rect width="58.4" height="30" rx="15" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.14)"/><text x="29.2" y="19.5" text-anchor="middle" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="500" fill="#A1A1AA" letter-spacing=".2">A11y</text></g>
+    <g transform="translate(536,40)" stroke="#A1A1AA" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="12" cy="12" r="20" stroke="rgba(255,255,255,0.14)" fill="rgba(255,255,255,0.06)"/><path d="M6 18 L18 6 M9 6 H18 V15"/></g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200" role="img" aria-label="Principles: Clarity first — If it needs explaining, it isn't finished.; Explainable AI — Every score shows its reasons.; Detail is the product — Spacing, motion and type carry the meaning.">
+  <clipPath id="pc"><rect width="1200" height="200" rx="26"/></clipPath>
+  <g clip-path="url(#pc)">
+    <rect width="1200" height="200" fill="#121219"/>
+    <rect x=".5" y=".5" width="1199" height="199" rx="25.5" fill="none" stroke="rgba(255,255,255,0.12)"/>
+    <g transform="translate(48,0)">
+      <text x="0" y="62" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#A78BFA">01</text>
+      <text x="0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="620" letter-spacing="-.6" fill="#F5F5F7">Clarity first</text>
+      <text x="0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#A1A1AA">If it needs explaining, it isn't finished.</text>
+    </g>
+<g transform="translate(416,0)">
+      <text x="0" y="62" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#A78BFA">02</text>
+      <text x="0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="620" letter-spacing="-.6" fill="#F5F5F7">Explainable AI</text>
+      <text x="0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#A1A1AA">Every score shows its reasons.</text>
+    </g>
+<line x1="392" y1="44" x2="392" y2="156" stroke="rgba(255,255,255,0.08)"/>
+<g transform="translate(784,0)">
+      <text x="0" y="62" font-family="'SF Mono', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="2" fill="#A78BFA">03</text>
+      <text x="0" y="104" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="620" letter-spacing="-.6" fill="#F5F5F7">Detail is the product</text>
+      <text x="0" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#A1A1AA">Spacing, motion and type carry the meaning.</text>
+    </g>
+<line x1="760" y1="44" x2="760" y2="156" stroke="rgba(255,255,255,0.08)"/>
+  </g>
+</svg>
