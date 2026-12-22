@@ -312,6 +312,7 @@ def main():
 
     {pic("footer", "Designed in detail.")}
     """)
+    readme = "\n".join(line.strip() for line in readme.splitlines()) + "\n"
     (OUT / "README.md").write_text(readme)
     print("wrote", OUT / "README.md", "and", len(list(ASSETS.glob('*.svg'))), "SVGs")
 
